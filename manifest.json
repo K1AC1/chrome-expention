@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "쇼핑몰 이미지 수집기",
+  "version": "1.0.0",
+  "description": "상품 대표 이미지 및 상세페이지 이미지를 추출하여 저장합니다.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads"
+  ],
+  "host_permissions": [
+    "https://smartstore.naver.com/*",
+    "https://brand.naver.com/*",
+    "https://*.pstatic.net/*"
+  ],
+  "action": {
+    "default_title": "이미지 다운로더",
+    "default_popup": "popup.html"
+  }
+}
